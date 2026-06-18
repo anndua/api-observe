@@ -162,10 +162,4 @@ I wanted to understand how API monitoring systems work internally and gain pract
 
 ---
 
-## Author
 
-**Ananthu A**
-
-Computer Science and Business Systems Student
-
-Model Engineering College
